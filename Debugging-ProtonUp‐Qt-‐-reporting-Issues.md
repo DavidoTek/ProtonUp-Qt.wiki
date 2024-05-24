@@ -1,5 +1,9 @@
 It sometimes can happen that there is an issue with ProtonUp-Qt. If that is the case, you should search if there is already a similar issue reported at the [GitHub Issues](https://github.com/DavidoTek/ProtonUp-Qt/issues). If there is no similar issue yet, create a new one.
 
+If the issue is not related to ProtonUp-Qt itself, but rather one of its supported compatibility tools like GE-Proton, take a look here: https://github.com/DavidoTek/ProtonUp-Qt/wiki/Issues-with-individual-compatibility-tools
+
+For issues related to ProtonUp-Qt, [create a new issue](https://github.com/DavidoTek/ProtonUp-Qt/issues/new/choose) and provide a precise description of how to produce that issue. Tell us which operating system you are using, what you tried to accomplish, what buttons you clicked, and what exactly happened.
+
 ### Capturing the Terminal output
 
 You are asked to run ProtonUp-Qt from the Terminal and copy the output to the issue. This will help us with your issue as the output contains important information about the fault.
