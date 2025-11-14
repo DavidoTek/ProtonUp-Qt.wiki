@@ -22,6 +22,8 @@ Wine | Take a look at https://appdb.winehq.org/ and https://bugs.winehq.org/
 DXVK *Runtime* | https://github.com/doitsujin/dxvk/issues
 vkd3d-proton *Runtime* | https://github.com/HansKristian-Work/vkd3d-proton/issues/
 DXVK Async *Runtime* | https://gitlab.com/Ph42oN/dxvk-gplasync/-/issues
+Boxtron ([possibly deprecated](https://github.com/DavidoTek/ProtonUp-Qt/issues/588)) | https://github.com/dreamer/boxtron
+Roberta ([possibly deprecated](https://github.com/DavidoTek/ProtonUp-Qt/issues/588)) | https://github.com/dreamer/roberta
 
 Game-specific issues and fixes can often also be found on ProtonDB: https://www.protondb.com/
 
